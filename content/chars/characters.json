@@ -1,0 +1,174 @@
+[
+ {
+  "id": "belial",
+  "name": "ベリアル",
+  "attr": "red",
+  "atk": 2400,
+  "image": "belial.jpg",
+  "cutin": "belial_cut.jpg",
+  "skill": {
+   "name": "血炎斬首",
+   "type": "burst",
+   "need": 30,
+   "value": 10.4
+  }
+ },
+ {
+  "id": "uriel",
+  "name": "ウリエル",
+  "attr": "red",
+  "atk": 1100,
+  "image": "uriel.jpg",
+  "cutin": "uriel_cut.jpg",
+  "skill": {
+   "name": "列断轟炎槍",
+   "type": "heal",
+   "need": 20,
+   "value": 15,
+   "over": 3
+  }
+ },
+ {
+  "id": "himiko",
+  "name": "卑弥呼",
+  "attr": "red",
+  "atk": 1150,
+  "image": "himiko.jpg",
+  "cutin": "himiko_cut.jpg",
+  "skill": {
+   "name": "神技の紅蓮",
+   "type": "judge",
+   "need": 18,
+   "value": 4
+  }
+ },
+ {
+  "id": "forneus",
+  "name": "フォルネウス",
+  "attr": "blue",
+  "atk": 2100,
+  "image": "forneus.jpg",
+  "cutin": "forneus_cut.jpg",
+  "skill": {
+   "name": "絶滅契約",
+   "type": "burst",
+   "need": 20,
+   "value": 6.4
+  }
+ },
+ {
+  "id": "siegfried",
+  "name": "ジークフリート",
+  "attr": "blue",
+  "atk": 1200,
+  "image": "siegfried.jpg",
+  "cutin": "siegfried_cut.jpg",
+  "skill": {
+   "name": "竜血の暴操",
+   "type": "judge",
+   "need": 22,
+   "value": 5
+  }
+ },
+ {
+  "id": "raphael",
+  "name": "ラファエル",
+  "attr": "blue",
+  "atk": 1050,
+  "image": "raphael.jpg",
+  "cutin": "raphael_cut.jpg",
+  "skill": {
+   "name": "神気脈流",
+   "type": "heal",
+   "need": 18,
+   "value": 10,
+   "over": 3
+  }
+ },
+ {
+  "id": "baphomet",
+  "name": "バフォメット",
+  "attr": "yellow",
+  "atk": 1800,
+  "image": "baphomet.jpg",
+  "cutin": "baphomet_cut.jpg",
+  "skill": {
+   "name": "異黒の雷光",
+   "type": "burst",
+   "need": 15,
+   "value": 4
+  }
+ },
+ {
+  "id": "michael",
+  "name": "ミカエル",
+  "attr": "yellow",
+  "atk": 1000,
+  "image": "michael.jpg",
+  "cutin": "michael_cut.jpg",
+  "skill": {
+   "name": "粒子斬り",
+   "type": "heal",
+   "need": 15,
+   "value": 10,
+   "over": 2
+  }
+ },
+ {
+  "id": "achilles",
+  "name": "アキレス",
+  "attr": "yellow",
+  "atk": 1150,
+  "image": "achilles.jpg",
+  "cutin": "achilles_cut.jpg",
+  "skill": {
+   "name": "金剛の激戦",
+   "type": "judge",
+   "need": 24,
+   "value": 6
+  }
+ },
+ {
+  "id": "ose",
+  "name": "オセ",
+  "attr": "green",
+  "atk": 2800,
+  "image": "ose.jpg",
+  "cutin": "ose_cut.jpg",
+  "skill": {
+   "name": "E・インパクト",
+   "type": "burst",
+   "need": 40,
+   "value": 16
+  }
+ },
+ {
+  "id": "robinhood",
+  "name": "ロビンフッド",
+  "attr": "green",
+  "atk": 1100,
+  "image": "robinhood.jpg",
+  "cutin": "robinhood_cut.jpg",
+  "skill": {
+   "name": "L・アロウズ",
+   "type": "judge",
+   "need": 26,
+   "value": 7
+  }
+ },
+ {
+  "id": "gabriel",
+  "name": "ガブリエル",
+  "attr": "green",
+  "atk": 1150,
+  "image": "gabriel.jpg",
+  "cutin": "gabriel_cut.jpg",
+  "skill": {
+   "name": "命道の砲撃",
+   "type": "heal",
+   "need": 25,
+   "value": 14,
+   "over": 4
+  }
+ }
+]

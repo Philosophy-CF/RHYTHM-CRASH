@@ -1,0 +1,9 @@
+{
+  "name": "4LANE RHYTHM",
+  "short_name": "4LANE",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0d0e24",
+  "theme_color": "#0d0e24"
+}

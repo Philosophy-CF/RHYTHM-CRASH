@@ -1,0 +1,77 @@
+{
+  "showDemo": false,
+  "songs": [
+    {
+      "id": "follow-the-white-rabbit",
+      "dir": "songs/follow-the-white-rabbit",
+      "chart": "chart.json",
+      "audio": "audio.mp3",
+      "jacket": "jacket.jpg"
+    },
+    {
+      "id": "dreamscanner",
+      "dir": "songs/dreamscanner",
+      "chart": "chart.json",
+      "audio": "audio.mp3",
+      "jacket": "jacket.jpg"
+    },
+    {
+      "id": "airflow",
+      "dir": "songs/airflow",
+      "chart": "chart.json",
+      "audio": "audio.mp3",
+      "jacket": "jacket.jpg"
+    },
+    {
+      "id": "on-her-majestys-executor",
+      "dir": "songs/on-her-majestys-executor",
+      "chart": "chart.json",
+      "audio": "audio.mp3",
+      "jacket": "jacket.jpg"
+    },
+    {
+      "id": "crack-party",
+      "dir": "songs/crack-party",
+      "chart": "chart.json",
+      "audio": "audio.mp3",
+      "jacket": "jacket.jpg"
+    },
+    {
+      "id": "revelation",
+      "dir": "songs/revelation",
+      "chart": "chart.json",
+      "audio": "audio.mp3",
+      "jacket": "jacket.jpg"
+    },
+    {
+      "id": "ghosts",
+      "dir": "songs/ghosts",
+      "chart": "chart.json",
+      "audio": "audio.mp3",
+      "jacket": "jacket.jpg"
+    },
+    {
+      "id": "alice-in-the-alice",
+      "dir": "songs/alice-in-the-alice",
+      "chart": "chart.json",
+      "audio": "audio.mp3",
+      "jacket": "jacket.jpg"
+    },
+    {
+      "id": "i-will-never-let-you-go",
+      "dir": "songs/i-will-never-let-you-go",
+      "chart": "chart.json",
+      "audio": "audio.mp3",
+      "jacket": "jacket.jpg"
+    },
+    {
+      "id": "unforgiven",
+      "dir": "songs/unforgiven",
+      "chart": "chart.json",
+      "audio": "audio.mp3",
+      "jacket": "jacket.jpg"
+    }
+  ],
+  "characters": "chars/characters.json",
+  "sfx": {}
+}

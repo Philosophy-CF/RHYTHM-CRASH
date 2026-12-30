@@ -1,0 +1,163 @@
+id,種類,曲ID,難易度,称号名,メモ
+n950:follow-the-white-rabbit,曲名称号,follow-the-white-rabbit,不問,Follow the White Rabbit,"Follow the White Rabbit ノーマル 950,000以上（難易度不問）"
+nfc:follow-the-white-rabbit:EASY,FC称号,follow-the-white-rabbit,EASY,非表裏性マニフォルド,Follow the White Rabbit EASY ノーマル フルコンボ
+nap:follow-the-white-rabbit:EASY,AP称号,follow-the-white-rabbit,EASY,エレメンタル・トポロジー,"Follow the White Rabbit EASY ノーマル 1,000,000(AP)"
+nfc:follow-the-white-rabbit:HARD,FC称号,follow-the-white-rabbit,HARD,栄華続性オリエンタビリティ,Follow the White Rabbit HARD ノーマル フルコンボ
+nap:follow-the-white-rabbit:HARD,AP称号,follow-the-white-rabbit,HARD,ワンダーランド・トポロジー,"Follow the White Rabbit HARD ノーマル 1,000,000(AP)"
+n980:follow-the-white-rabbit:EXTRA,キャラ称号,follow-the-white-rabbit,EXTRA,試験最適,"Follow the White Rabbit EXTRA ノーマル 980,000以上"
+nfc:follow-the-white-rabbit:EXTRA,FC称号,follow-the-white-rabbit,EXTRA,軌跡の調和,Follow the White Rabbit EXTRA ノーマル フルコンボ
+nap:follow-the-white-rabbit:EXTRA,AP称号,follow-the-white-rabbit,EXTRA,終わりなき軌跡,"Follow the White Rabbit EXTRA ノーマル 1,000,000(AP)"
+fgoal:follow-the-white-rabbit,フィーバー称号,follow-the-white-rabbit,,四色拡散チェーンリアクション,"Follow the White Rabbit フィーバースコア2,000,000"
+n950:dreamscanner,曲名称号,dreamscanner,不問,DreamScanner,"DreamScanner ノーマル 950,000以上（難易度不問）"
+nfc:dreamscanner:EASY,FC称号,dreamscanner,EASY,蒼鴉のパラドックス,DreamScanner EASY ノーマル フルコンボ
+nap:dreamscanner:EASY,AP称号,dreamscanner,EASY,直観の異論,"DreamScanner EASY ノーマル 1,000,000(AP)"
+nfc:dreamscanner:HARD,FC称号,dreamscanner,HARD,白鴉のアンチテーゼ,DreamScanner HARD ノーマル フルコンボ
+nap:dreamscanner:HARD,AP称号,dreamscanner,HARD,蒼穹包む命題,"DreamScanner HARD ノーマル 1,000,000(AP)"
+n980:dreamscanner:EXTRA,キャラ称号,dreamscanner,EXTRA,ワンナイト・ウィスパー,"DreamScanner EXTRA ノーマル 980,000以上"
+nfc:dreamscanner:EXTRA,FC称号,dreamscanner,EXTRA,白鴉のスード・パラドックス,DreamScanner EXTRA ノーマル フルコンボ
+nap:dreamscanner:EXTRA,AP称号,dreamscanner,EXTRA,真蒼導く対偶,"DreamScanner EXTRA ノーマル 1,000,000(AP)"
+fgoal:dreamscanner,フィーバー称号,dreamscanner,,クロウ・トゥルース・ヘイヴン,"DreamScanner フィーバースコア2,050,000"
+n950:airflow,曲名称号,airflow,不問,Airflow,"Airflow ノーマル 950,000以上（難易度不問）"
+nfc:airflow:EASY,FC称号,airflow,EASY,コヒーレンス,Airflow EASY ノーマル フルコンボ
+nap:airflow:EASY,AP称号,airflow,EASY,ウェイヴファンクション,"Airflow EASY ノーマル 1,000,000(AP)"
+nfc:airflow:HARD,FC称号,airflow,HARD,ネゲントロピー,Airflow HARD ノーマル フルコンボ
+nap:airflow:HARD,AP称号,airflow,HARD,フィルド・ニューワールド,"Airflow HARD ノーマル 1,000,000(AP)"
+n980:airflow:EXTRA,キャラ称号,airflow,EXTRA,プレシャスメモリー,"Airflow EXTRA ノーマル 980,000以上"
+nfc:airflow:EXTRA,FC称号,airflow,EXTRA,重なる世解,Airflow EXTRA ノーマル フルコンボ
+nap:airflow:EXTRA,AP称号,airflow,EXTRA,崩烙の世解,"Airflow EXTRA ノーマル 1,000,000(AP)"
+fgoal:airflow,フィーバー称号,airflow,,シアニド・オーバーラップ,"Airflow フィーバースコア2,350,000"
+n950:on-her-majestys-executor,曲名称号,on-her-majestys-executor,不問,On Her Majesty's Executor,"On Her Majesty's Executor ノーマル 950,000以上（難易度不問）"
+nfc:on-her-majestys-executor:EASY,FC称号,on-her-majestys-executor,EASY,限論顕現,On Her Majesty's Executor EASY ノーマル フルコンボ
+nap:on-her-majestys-executor:EASY,AP称号,on-her-majestys-executor,EASY,超越シャットダウン,"On Her Majesty's Executor EASY ノーマル 1,000,000(AP)"
+nfc:on-her-majestys-executor:HARD,FC称号,on-her-majestys-executor,HARD,青春の直感,On Her Majesty's Executor HARD ノーマル フルコンボ
+nap:on-her-majestys-executor:HARD,AP称号,on-her-majestys-executor,HARD,唯限の崇嬢,"On Her Majesty's Executor HARD ノーマル 1,000,000(AP)"
+n980:on-her-majestys-executor:EXTRA,キャラ称号,on-her-majestys-executor,EXTRA,特製デルタ,"On Her Majesty's Executor EXTRA ノーマル 980,000以上"
+nfc:on-her-majestys-executor:EXTRA,FC称号,on-her-majestys-executor,EXTRA,ラスト・スタンド,On Her Majesty's Executor EXTRA ノーマル フルコンボ
+nap:on-her-majestys-executor:EXTRA,AP称号,on-her-majestys-executor,EXTRA,極限の解析,"On Her Majesty's Executor EXTRA ノーマル 1,000,000(AP)"
+fgoal:on-her-majestys-executor,フィーバー称号,on-her-majestys-executor,,超越エンドリーマー,"On Her Majesty's Executor フィーバースコア2,000,000"
+n950:crack-party,曲名称号,crack-party,不問,Crack party,"Crack party ノーマル 950,000以上（難易度不問）"
+nfc:crack-party:EASY,FC称号,crack-party,EASY,翠機のカリキュレーター,Crack party EASY ノーマル フルコンボ
+nap:crack-party:EASY,AP称号,crack-party,EASY,暴創の造物,"Crack party EASY ノーマル 1,000,000(AP)"
+nfc:crack-party:HARD,FC称号,crack-party,HARD,アリスメティック,Crack party HARD ノーマル フルコンボ
+nap:crack-party:HARD,AP称号,crack-party,HARD,電讃の魔機,"Crack party HARD ノーマル 1,000,000(AP)"
+n980:crack-party:EXTRA,キャラ称号,crack-party,EXTRA,エクスティンク,"Crack party EXTRA ノーマル 980,000以上"
+nfc:crack-party:EXTRA,FC称号,crack-party,EXTRA,全弾捕捉,Crack party EXTRA ノーマル フルコンボ
+nap:crack-party:EXTRA,AP称号,crack-party,EXTRA,元創の帰界者,"Crack party EXTRA ノーマル 1,000,000(AP)"
+fgoal:crack-party,フィーバー称号,crack-party,,エニグマ・エラディケイト,"Crack party フィーバースコア2,100,000"
+n950:revelation,曲名称号,revelation,不問,Revelation,"Revelation ノーマル 950,000以上（難易度不問）"
+nfc:revelation:EASY,FC称号,revelation,EASY,オプティカルサイト,Revelation EASY ノーマル フルコンボ
+nap:revelation:EASY,AP称号,revelation,EASY,空間描図,"Revelation EASY ノーマル 1,000,000(AP)"
+nfc:revelation:HARD,FC称号,revelation,HARD,オプティカルリード,Revelation HARD ノーマル フルコンボ
+nap:revelation:HARD,AP称号,revelation,HARD,根原論理,"Revelation HARD ノーマル 1,000,000(AP)"
+n980:revelation:EXTRA,キャラ称号,revelation,EXTRA,大原論,"Revelation EXTRA ノーマル 980,000以上"
+nfc:revelation:EXTRA,FC称号,revelation,EXTRA,曲面軌跡,Revelation EXTRA ノーマル フルコンボ
+nap:revelation:EXTRA,AP称号,revelation,EXTRA,不朽の極論,"Revelation EXTRA ノーマル 1,000,000(AP)"
+fgoal:revelation,フィーバー称号,revelation,,レッスン！！,"Revelation フィーバースコア2,000,000"
+n950:ghosts,曲名称号,ghosts,不問,Ghosts,"Ghosts ノーマル 950,000以上（難易度不問）"
+nfc:ghosts:EASY,FC称号,ghosts,EASY,リアライズ・ビート,Ghosts EASY ノーマル フルコンボ
+nap:ghosts:EASY,AP称号,ghosts,EASY,粋奏の音群論,"Ghosts EASY ノーマル 1,000,000(AP)"
+nfc:ghosts:HARD,FC称号,ghosts,HARD,ウィニング・ビアース,Ghosts HARD ノーマル フルコンボ
+nap:ghosts:HARD,AP称号,ghosts,HARD,煌換の理戦論,"Ghosts HARD ノーマル 1,000,000(AP)"
+n980:ghosts:EXTRA,キャラ称号,ghosts,EXTRA,セオライズ・ストライク,"Ghosts EXTRA ノーマル 980,000以上"
+nfc:ghosts:EXTRA,FC称号,ghosts,EXTRA,剣論カテゴライズ,Ghosts EXTRA ノーマル フルコンボ
+nap:ghosts:EXTRA,AP称号,ghosts,EXTRA,拡命の大群論,"Ghosts EXTRA ノーマル 1,000,000(AP)"
+fgoal:ghosts,フィーバー称号,ghosts,,ソルヴェイブル・グルゥブ,"Ghosts フィーバースコア1,950,000"
+n950:alice-in-the-alice,曲名称号,alice-in-the-alice,不問,Alice in the ALICE,"Alice in the ALICE ノーマル 950,000以上（難易度不問）"
+nfc:alice-in-the-alice:EASY,FC称号,alice-in-the-alice,EASY,幸せをあなたに,Alice in the ALICE EASY ノーマル フルコンボ
+nap:alice-in-the-alice:EASY,AP称号,alice-in-the-alice,EASY,ハッピー210！,"Alice in the ALICE EASY ノーマル 1,000,000(AP)"
+nfc:alice-in-the-alice:HARD,FC称号,alice-in-the-alice,HARD,ジャンピン・アラウンド,Alice in the ALICE HARD ノーマル フルコンボ
+nap:alice-in-the-alice:HARD,AP称号,alice-in-the-alice,HARD,ハッピー227！,"Alice in the ALICE HARD ノーマル 1,000,000(AP)"
+n980:alice-in-the-alice:EXTRA,キャラ称号,alice-in-the-alice,EXTRA,ハッピー♡,"Alice in the ALICE EXTRA ノーマル 980,000以上"
+nfc:alice-in-the-alice:EXTRA,FC称号,alice-in-the-alice,EXTRA,ハッピー★,Alice in the ALICE EXTRA ノーマル フルコンボ
+nap:alice-in-the-alice:EXTRA,AP称号,alice-in-the-alice,EXTRA,ウィルス・オン・パレード,"Alice in the ALICE EXTRA ノーマル 1,000,000(AP)"
+fgoal:alice-in-the-alice,フィーバー称号,alice-in-the-alice,,フィーバーハッピー！！！,"Alice in the ALICE フィーバースコア1,650,000"
+n950:i-will-never-let-you-go,曲名称号,i-will-never-let-you-go,不問,I will never let you go,"I will never let you go ノーマル 950,000以上（難易度不問）"
+nfc:i-will-never-let-you-go:EASY,FC称号,i-will-never-let-you-go,EASY,Call-Me,I will never let you go EASY ノーマル フルコンボ
+nap:i-will-never-let-you-go:EASY,AP称号,i-will-never-let-you-go,EASY,想いを繋いで,"I will never let you go EASY ノーマル 1,000,000(AP)"
+nfc:i-will-never-let-you-go:HARD,FC称号,i-will-never-let-you-go,HARD,Make-You,I will never let you go HARD ノーマル フルコンボ
+nap:i-will-never-let-you-go:HARD,AP称号,i-will-never-let-you-go,HARD,その手を離さないで,"I will never let you go HARD ノーマル 1,000,000(AP)"
+n980:i-will-never-let-you-go:EXTRA,キャラ称号,i-will-never-let-you-go,EXTRA,アンフィニッシュド,"I will never let you go EXTRA ノーマル 980,000以上"
+nfc:i-will-never-let-you-go:EXTRA,FC称号,i-will-never-let-you-go,EXTRA,Name-Of,I will never let you go EXTRA ノーマル フルコンボ
+nap:i-will-never-let-you-go:EXTRA,AP称号,i-will-never-let-you-go,EXTRA,序応の対核戦,"I will never let you go EXTRA ノーマル 1,000,000(AP)"
+fgoal:i-will-never-let-you-go,フィーバー称号,i-will-never-let-you-go,,アイム・イン・ワンダーランド,"I will never let you go フィーバースコア1,950,000"
+n950:unforgiven,曲名称号,unforgiven,不問,Unforgiven,"Unforgiven ノーマル 950,000以上（難易度不問）"
+nfc:unforgiven:EASY,FC称号,unforgiven,EASY,必要な犠牲,Unforgiven EASY ノーマル フルコンボ
+nap:unforgiven:EASY,AP称号,unforgiven,EASY,紅蓮の正義,"Unforgiven EASY ノーマル 1,000,000(AP)"
+nfc:unforgiven:HARD,FC称号,unforgiven,HARD,決騎の潮流,Unforgiven HARD ノーマル フルコンボ
+nap:unforgiven:HARD,AP称号,unforgiven,HARD,凶堅なる正義,"Unforgiven HARD ノーマル 1,000,000(AP)"
+n980:unforgiven:EXTRA,キャラ称号,unforgiven,EXTRA,宣戦布告,"Unforgiven EXTRA ノーマル 980,000以上"
+nfc:unforgiven:EXTRA,FC称号,unforgiven,EXTRA,聖義の烈燃,Unforgiven EXTRA ノーマル フルコンボ
+nap:unforgiven:EXTRA,AP称号,unforgiven,EXTRA,凶心者の聖儀,"Unforgiven EXTRA ノーマル 1,000,000(AP)"
+fgoal:unforgiven,フィーバー称号,unforgiven,,エクスカリバー・ネオ,"Unforgiven フィーバースコア1,850,000"
+n950:administrative-division,曲名称号,administrative-division,不問,Administrative Division,"Administrative Division ノーマル 950,000以上（難易度不問）"
+nfc:administrative-division:EASY,FC称号,administrative-division,EASY,神助の心礼情,Administrative Division EASY ノーマル フルコンボ
+nap:administrative-division:EASY,AP称号,administrative-division,EASY,空全絶語,"Administrative Division EASY ノーマル 1,000,000(AP)"
+nfc:administrative-division:HARD,FC称号,administrative-division,HARD,神の裁量,Administrative Division HARD ノーマル フルコンボ
+nap:administrative-division:HARD,AP称号,administrative-division,HARD,天空の墜撃,"Administrative Division HARD ノーマル 1,000,000(AP)"
+n980:administrative-division:EXTRA,キャラ称号,administrative-division,EXTRA,荒神の絶撃,"Administrative Division EXTRA ノーマル 980,000以上"
+nfc:administrative-division:EXTRA,FC称号,administrative-division,EXTRA,真威堕雷,Administrative Division EXTRA ノーマル フルコンボ
+nap:administrative-division:EXTRA,AP称号,administrative-division,EXTRA,焔雷の全能神,"Administrative Division EXTRA ノーマル 1,000,000(AP)"
+fgoal:administrative-division,フィーバー称号,administrative-division,,神権ケラウノス,"Administrative Division フィーバースコア1,900,000"
+n950:downfall,曲名称号,downfall,不問,Downfall,"Downfall ノーマル 950,000以上（難易度不問）"
+nfc:downfall:EASY,FC称号,downfall,EASY,バルーンE.C.P.,Downfall EASY ノーマル フルコンボ
+nap:downfall:EASY,AP称号,downfall,EASY,マジカルバルーン,"Downfall EASY ノーマル 1,000,000(AP)"
+nfc:downfall:HARD,FC称号,downfall,HARD,ノー・ディヴィニティ,Downfall HARD ノーマル フルコンボ
+nap:downfall:HARD,AP称号,downfall,HARD,ブレイク・ディヴィニティ,"Downfall HARD ノーマル 1,000,000(AP)"
+n980:downfall:EXTRA,キャラ称号,downfall,EXTRA,ホールドイン,"Downfall EXTRA ノーマル 980,000以上"
+nfc:downfall:EXTRA,FC称号,downfall,EXTRA,リジェクトイン,Downfall EXTRA ノーマル フルコンボ
+nap:downfall:EXTRA,AP称号,downfall,EXTRA,総慧なる百科,"Downfall EXTRA ノーマル 1,000,000(AP)"
+fgoal:downfall,フィーバー称号,downfall,,プロフューズ・バルーンズ,"Downfall フィーバースコア2,100,000"
+n950:sneer-of-society,曲名称号,sneer-of-society,不問,"Sneer of ""Society""","Sneer of ""Society"" ノーマル 950,000以上（難易度不問）"
+nfc:sneer-of-society:EASY,FC称号,sneer-of-society,EASY,ランダム・ラック,"Sneer of ""Society"" EASY ノーマル フルコンボ"
+nap:sneer-of-society:EASY,AP称号,sneer-of-society,EASY,スペース・パラドックス,"Sneer of ""Society"" EASY ノーマル 1,000,000(AP)"
+nfc:sneer-of-society:HARD,FC称号,sneer-of-society,HARD,ギャラクティク・レア,"Sneer of ""Society"" HARD ノーマル フルコンボ"
+nap:sneer-of-society:HARD,AP称号,sneer-of-society,HARD,スペシャル・ストリーム,"Sneer of ""Society"" HARD ノーマル 1,000,000(AP)"
+n980:sneer-of-society:EXTRA,キャラ称号,sneer-of-society,EXTRA,データ侵食粒子,"Sneer of ""Society"" EXTRA ノーマル 980,000以上"
+nfc:sneer-of-society:EXTRA,FC称号,sneer-of-society,EXTRA,千載一遇戦略,"Sneer of ""Society"" EXTRA ノーマル フルコンボ"
+nap:sneer-of-society:EXTRA,AP称号,sneer-of-society,EXTRA,未確の宙選者,"Sneer of ""Society"" EXTRA ノーマル 1,000,000(AP)"
+fgoal:sneer-of-society,フィーバー称号,sneer-of-society,,スペース・ディスカバリ,"Sneer of ""Society"" フィーバースコア1,900,000"
+n950:wish-your-success,曲名称号,wish-your-success,不問,Wish Your Success,"Wish Your Success ノーマル 950,000以上（難易度不問）"
+nfc:wish-your-success:EASY,FC称号,wish-your-success,EASY,シェルグレネード,Wish Your Success EASY ノーマル フルコンボ
+nap:wish-your-success:EASY,AP称号,wish-your-success,EASY,オーディトリウム,"Wish Your Success EASY ノーマル 1,000,000(AP)"
+nfc:wish-your-success:HARD,FC称号,wish-your-success,HARD,エクスプロール,Wish Your Success HARD ノーマル フルコンボ
+nap:wish-your-success:HARD,AP称号,wish-your-success,HARD,幾何の機刃,"Wish Your Success HARD ノーマル 1,000,000(AP)"
+n980:wish-your-success:EXTRA,キャラ称号,wish-your-success,EXTRA,パーティタイム,"Wish Your Success EXTRA ノーマル 980,000以上"
+nfc:wish-your-success:EXTRA,FC称号,wish-your-success,EXTRA,アナティカルブレード,Wish Your Success EXTRA ノーマル フルコンボ
+nap:wish-your-success:EXTRA,AP称号,wish-your-success,EXTRA,煌式の大機刃,"Wish Your Success EXTRA ノーマル 1,000,000(AP)"
+fgoal:wish-your-success,フィーバー称号,wish-your-success,,ターミネイトブレード,"Wish Your Success フィーバースコア1,950,000"
+n950:sneer-of-society-xmas,曲名称号,sneer-of-society-xmas,不問,"Sneer of ""Society"" (Christmas)","Sneer of ""Society"" (Christmas) ノーマル 950,000以上（難易度不問）"
+nfc:sneer-of-society-xmas:EASY,FC称号,sneer-of-society-xmas,EASY,オープン・データ,"Sneer of ""Society"" (Christmas) EASY ノーマル フルコンボ"
+nap:sneer-of-society-xmas:EASY,AP称号,sneer-of-society-xmas,EASY,マイプラセル,"Sneer of ""Society"" (Christmas) EASY ノーマル 1,000,000(AP)"
+nfc:sneer-of-society-xmas:HARD,FC称号,sneer-of-society-xmas,HARD,鮮血のクリスマス,"Sneer of ""Society"" (Christmas) HARD ノーマル フルコンボ"
+nap:sneer-of-society-xmas:HARD,AP称号,sneer-of-society-xmas,HARD,聖宴の彩血者,"Sneer of ""Society"" (Christmas) HARD ノーマル 1,000,000(AP)"
+n980:sneer-of-society-xmas:EXTRA,キャラ称号,sneer-of-society-xmas,EXTRA,標本追加,"Sneer of ""Society"" (Christmas) EXTRA ノーマル 980,000以上"
+nfc:sneer-of-society-xmas:EXTRA,FC称号,sneer-of-society-xmas,EXTRA,グレイトフル・メディウム,"Sneer of ""Society"" (Christmas) EXTRA ノーマル フルコンボ"
+nap:sneer-of-society-xmas:EXTRA,AP称号,sneer-of-society-xmas,EXTRA,血晶の研集者,"Sneer of ""Society"" (Christmas) EXTRA ノーマル 1,000,000(AP)"
+fgoal:sneer-of-society-xmas,フィーバー称号,sneer-of-society-xmas,,ブラッディ・クリスマス,"Sneer of ""Society"" (Christmas) フィーバースコア1,900,000"
+n950:follow-the-white-rabbit-xmas,曲名称号,follow-the-white-rabbit-xmas,不問,Follow the White Rabbit (Christmas),"Follow the White Rabbit (Christmas) ノーマル 950,000以上（難易度不問）"
+nfc:follow-the-white-rabbit-xmas:EASY,FC称号,follow-the-white-rabbit-xmas,EASY,雪に紛れて,Follow the White Rabbit (Christmas) EASY ノーマル フルコンボ
+nap:follow-the-white-rabbit-xmas:EASY,AP称号,follow-the-white-rabbit-xmas,EASY,ステルス・スター,"Follow the White Rabbit (Christmas) EASY ノーマル 1,000,000(AP)"
+nfc:follow-the-white-rabbit-xmas:HARD,FC称号,follow-the-white-rabbit-xmas,HARD,クリミナル・デシジョン,Follow the White Rabbit (Christmas) HARD ノーマル フルコンボ
+nap:follow-the-white-rabbit-xmas:HARD,AP称号,follow-the-white-rabbit-xmas,HARD,暗夜彩る冬怪盗,"Follow the White Rabbit (Christmas) HARD ノーマル 1,000,000(AP)"
+n980:follow-the-white-rabbit-xmas:EXTRA,キャラ称号,follow-the-white-rabbit-xmas,EXTRA,ナイトチェイス・ファンタジー,"Follow the White Rabbit (Christmas) EXTRA ノーマル 980,000以上"
+nfc:follow-the-white-rabbit-xmas:EXTRA,FC称号,follow-the-white-rabbit-xmas,EXTRA,ナイトシュート・ファントム,Follow the White Rabbit (Christmas) EXTRA ノーマル フルコンボ
+nap:follow-the-white-rabbit-xmas:EXTRA,AP称号,follow-the-white-rabbit-xmas,EXTRA,神出義賊,"Follow the White Rabbit (Christmas) EXTRA ノーマル 1,000,000(AP)"
+fgoal:follow-the-white-rabbit-xmas,フィーバー称号,follow-the-white-rabbit-xmas,,スター・オン・ザ・ツリー,"Follow the White Rabbit (Christmas) フィーバースコア1,900,000"
+n950:i-will-never-let-you-go-xmas,曲名称号,i-will-never-let-you-go-xmas,不問,I will never let you go (Christmas),"I will never let you go (Christmas) ノーマル 950,000以上（難易度不問）"
+nfc:i-will-never-let-you-go-xmas:EASY,FC称号,i-will-never-let-you-go-xmas,EASY,耳寄り情報,I will never let you go (Christmas) EASY ノーマル フルコンボ
+nap:i-will-never-let-you-go-xmas:EASY,AP称号,i-will-never-let-you-go-xmas,EASY,ベストパスカル,"I will never let you go (Christmas) EASY ノーマル 1,000,000(AP)"
+nfc:i-will-never-let-you-go-xmas:HARD,FC称号,i-will-never-let-you-go-xmas,HARD,リポーター,I will never let you go (Christmas) HARD ノーマル フルコンボ
+nap:i-will-never-let-you-go-xmas:HARD,AP称号,i-will-never-let-you-go-xmas,HARD,祝雪する天歓者,"I will never let you go (Christmas) HARD ノーマル 1,000,000(AP)"
+n980:i-will-never-let-you-go-xmas:EXTRA,キャラ称号,i-will-never-let-you-go-xmas,EXTRA,ロマンチックタイム,"I will never let you go (Christmas) EXTRA ノーマル 980,000以上"
+nfc:i-will-never-let-you-go-xmas:EXTRA,FC称号,i-will-never-let-you-go-xmas,EXTRA,ハイエスト・パスカル,I will never let you go (Christmas) EXTRA ノーマル フルコンボ
+nap:i-will-never-let-you-go-xmas:EXTRA,AP称号,i-will-never-let-you-go-xmas,EXTRA,流伝する天覧者,"I will never let you go (Christmas) EXTRA ノーマル 1,000,000(AP)"
+fgoal:i-will-never-let-you-go-xmas,フィーバー称号,i-will-never-let-you-go-xmas,,ホーリエスト・パスカル,I will never let you go (Christmas) フィーバースコア1,850,000
+n950:alice-in-the-alice-xmas,曲名称号,alice-in-the-alice-xmas,不問,Alice in the ALICE (Christmas),"Alice in the ALICE (Christmas) ノーマル 950,000以上（難易度不問）"
+nfc:alice-in-the-alice-xmas:EASY,FC称号,alice-in-the-alice-xmas,EASY,エンデヴァー・デリヴァー,Alice in the ALICE (Christmas) EASY ノーマル フルコンボ
+nap:alice-in-the-alice-xmas:EASY,AP称号,alice-in-the-alice-xmas,EASY,エピックインヴェンション,"Alice in the ALICE (Christmas) EASY ノーマル 1,000,000(AP)"
+nfc:alice-in-the-alice-xmas:HARD,FC称号,alice-in-the-alice-xmas,HARD,夜明けまで,Alice in the ALICE (Christmas) HARD ノーマル フルコンボ
+nap:alice-in-the-alice-xmas:HARD,AP称号,alice-in-the-alice-xmas,HARD,聖喜の冬鳴者,"Alice in the ALICE (Christmas) HARD ノーマル 1,000,000(AP)"
+n980:alice-in-the-alice-xmas:EXTRA,キャラ称号,alice-in-the-alice-xmas,EXTRA,勝負はこれから,"Alice in the ALICE (Christmas) EXTRA ノーマル 980,000以上"
+nfc:alice-in-the-alice-xmas:EXTRA,FC称号,alice-in-the-alice-xmas,EXTRA,エンドレス・チャレンジ,Alice in the ALICE (Christmas) EXTRA ノーマル フルコンボ
+nap:alice-in-the-alice-xmas:EXTRA,AP称号,alice-in-the-alice-xmas,EXTRA,確喜の発明者,"Alice in the ALICE (Christmas) EXTRA ノーマル 1,000,000(AP)"
+fgoal:alice-in-the-alice-xmas,フィーバー称号,alice-in-the-alice-xmas,,エポックハレーション,Alice in the ALICE (Christmas) フィーバースコア1,700,000
